@@ -2,6 +2,8 @@
 
 Control Roon Server from a full-screen 4K interface on LibreELEC. Roon Server sends audio directly to the selected playback zone.
 
+![Roon home screen · 首页](screenshots/home.png)
+
 ## Features
 
 - Browse albums, artists and playlists, or search the music library.
@@ -29,6 +31,20 @@ This independent project is not affiliated with Roon Labs.
 **界面语言** · 英语、繁体中文、简体中文
 
 本项目独立开发，与 Roon Labs 无隶属关系。
+
+---
+
+## Screenshots · 界面预览
+
+### Album library · 专辑库
+
+![Album library · 专辑库](screenshots/albums.png)
+
+### Mobile remote · 手机遥控
+
+<p align="center">
+  <img src="screenshots/mobile.png" width="320" alt="Mobile remote · 手机遥控">
+</p>
 
 ---
 
