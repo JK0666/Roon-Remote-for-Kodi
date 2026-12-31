@@ -1,6 +1,6 @@
 # Roon Remote for Kodi
 
-**v0.2.2 · LibreELEC · Python 3.10+**
+**v0.2.5 · LibreELEC · Python 3.10+**
 
 Browse music and switch zones from a full-screen 4K interface on LibreELEC. Roon Server streams audio directly to the selected zone.
 
@@ -8,7 +8,7 @@ Browse music and switch zones from a full-screen 4K interface on LibreELEC. Roon
 
 ## Download
 
-**[Roon Remote for Kodi ↓](https://jk0666.github.io/repository.jk0666/plugin.audio.roon/plugin.audio.roon-0.2.2.zip)** · [ELEC HUD Remote](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html)
+**[Roon Remote for Kodi ↓](https://github.com/JK0666/Roon-Remote-for-Kodi/releases/download/v0.2.5/plugin.audio.roon-0.2.5.zip)** · [ELEC HUD Remote](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html)
 
 <details>
 <summary><strong>简体中文</strong></summary>
